@@ -8,12 +8,16 @@ if [[ "$(uname)" == "Darwin" ]]; then
     SUGGESTIONS="$brew_prefix/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
     HIGHLIGHTS="$brew_prefix/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 
+    alias ls='ls -G'
+
 elif [[ "$(uname)" == "Linux" ]]; then
     export MOVIE_DIR="$HOME/Videos"
 
     # debian package paths
     SUGGESTIONS="/usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
     HIGHLIGHTS="/usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+
+    alias ls='ls --color=auto'
 fi
 
 # prompt for loonix bs
