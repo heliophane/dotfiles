@@ -38,6 +38,7 @@ zstyle ':completion:*' menu select
 # aliases
 alias fetch="fastfetch"
 alias reload="source ~/.zshrc"
+alias dotpull='git -C ~/.dotfiles pull --ff-only && stow -d ~/.dotfiles -t ~ --restow zsh git vim && source ~/.zshrc'
 
 # yt-dlp aliases
 alias yt="yt-dlp --add-metadata -i"
